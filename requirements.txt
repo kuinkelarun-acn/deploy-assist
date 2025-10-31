@@ -1,0 +1,4 @@
+# Minimal requirements for Phase 1 (mostly stdlib)
+# Add more dependencies as we progress to later phases
+pytest
+python-dotenv
